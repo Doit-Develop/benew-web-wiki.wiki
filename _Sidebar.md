@@ -1,3 +1,7 @@
 **Benew Documentation**
 - [[Benew ERD|Benew-ERD]]
 
+
+**How To**
+- [[AWS RDS에 연결하기|AWS-RDS에-연결하기]]
+
