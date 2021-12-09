@@ -1,2 +1,3 @@
-**How To**
-- AWS RDS 접속하기
+**Benew Documentation**
+- [[Benew ERD|/posts/benew-erd]]
+
