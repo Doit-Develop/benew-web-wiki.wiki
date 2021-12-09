@@ -1,3 +1,3 @@
 **Benew Documentation**
-- [[Benew ERD|/posts/benew-erd]]
+- [Benew ERD](posts/benew-erd.md)
 
