@@ -5,4 +5,4 @@
 
 **How To**
 - [[AWS RDS에 연결하기|AWS-RDS에-연결하기]]
-- [[AWS EC2에 ssh로 접속하기|AWS-EC2에-ssh로-접속하기]]
+- [[AWS ssh 클라이언트로 EC2에 접속하기|AWS-ssh-클라이언트로-EC2에-접속하기]]
